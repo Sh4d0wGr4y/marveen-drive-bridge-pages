@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marveen Drive Bridge</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:1.7rem;margin-bottom:.25rem}
+.sub{opacity:.7;margin-top:0}
+h2{font-size:1.15rem;margin-top:2rem}
+ul{padding-left:1.2rem} li{margin:.35rem 0}
+a{color:#0b64d0} @media(prefers-color-scheme:dark){a{color:#7db4ff}}
+.box{border:1px solid rgba(128,128,128,.35);border-radius:8px;padding:1rem 1.25rem;margin-top:1.5rem}
+footer{margin-top:2.5rem;font-size:.9rem;opacity:.7}
+</style></head><body>
+<h1>Marveen Drive Bridge</h1>
+<p class="sub">A personal, single-user tool for one person's own Google Drive.</p>
+
+<h2>What this application does</h2>
+<p>Marveen Drive Bridge is a private assistant tool used by one individual. It carries
+the state of that person's own work between the AI assistants they use, by writing and
+reading small files in their own Google Drive. It is not a product, it has no other
+users, and no one can sign up for it.</p>
+
+<h2>What access it uses</h2>
+<ul>
+  <li>It requests exactly one Google authorization scope:
+      <code>https://www.googleapis.com/auth/drive.file</code>.</li>
+  <li>That scope limits it to files it created itself, plus files the owner explicitly
+      hands to it. It cannot list, read or modify the rest of the owner's Drive.</li>
+  <li>It does not request Gmail, Calendar, Contacts, or full Drive access.</li>
+</ul>
+
+<h2>What it is allowed to touch</h2>
+<ul>
+  <li>A folder it creates in the owner's Drive, and the files inside it.</li>
+  <li>Nothing else. Files that existed in the Drive before are not visible to it.</li>
+</ul>
+
+<div class="box">
+  <strong>Privacy</strong><br>
+  How this application handles Google user data is described here:
+  <a href="./privacy.html">Privacy Policy</a>.
+</div>
+
+<footer>
+Operated privately by the owner of this GitHub account for their own personal use.
+</footer>
+</body></html>
